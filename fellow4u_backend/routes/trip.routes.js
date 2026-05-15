@@ -1,0 +1,10 @@
+const express = require('express');
+const router  = express.Router();
+const auth    = require('../middleware/auth.middleware');
+const { createTrip, getMyTrips, getTripById, updateTrip, deleteTrip } = require('../controllers/trip.controller');
+router.post('/',            auth, createTrip);
+router.get('/my',           auth, getMyTrips);
+router.get('/:tripId',      auth, getTripById);
+router.put('/:tripId',      auth, updateTrip);
+router.delete('/:tripId',   auth, deleteTrip);
+module.exports = router;

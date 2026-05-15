@@ -1,0 +1,16 @@
+# NodeJS
+node_modules/
+.env
+
+# Flutter
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+
+# VSCode
+.vscode/
+
+# MacOS
+.DS_Store
